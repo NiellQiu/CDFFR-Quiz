@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" data-text-size="normal">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CDFFR Paper 1 and Paper 2 revision website with two 70-question practice sets.">
+  <title>CDFFR Exam Prep</title>
+  <link rel="stylesheet" href="./styles/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#app">Skip to main content</a>
+  <header class="site-header">
+    <div class="brand-block">
+      <a class="brand" href="#/dashboard" aria-label="CDFFR Exam Prep dashboard">
+        <span class="brand-mark" aria-hidden="true">DF</span>
+        <span><strong>CDFFR</strong><small>Exam Prep</small></span>
+      </a>
+      <button id="menu-toggle" class="icon-button menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+    </div>
+    <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+      <a href="#/dashboard" data-nav="dashboard">Dashboard</a>
+      <a href="#/notes" data-nav="notes">Paper 1 Notes</a>
+      <a href="#/practice" data-nav="practice">Practice</a>
+      <a href="#/exam" data-nav="exam">70-MCQ Sets</a>
+      <a href="#/weak" data-nav="weak">Weak Topics</a>
+      <a href="#/paper2" data-nav="paper2">Paper 2 Guide</a>
+      <a href="#/checklist" data-nav="checklist">Checklist</a>
+      <a href="#/sources" data-nav="sources">Sources</a>
+    </nav>
+    <div class="header-tools" aria-label="Text size controls">
+      <button class="icon-button" id="text-smaller" type="button" aria-label="Decrease text size">A−</button>
+      <button class="icon-button" id="text-reset" type="button" aria-label="Reset text size">A</button>
+      <button class="icon-button" id="text-larger" type="button" aria-label="Increase text size">A+</button>
+    </div>
+  </header>
+  <main id="app" class="app-shell" tabindex="-1"></main>
+  <footer class="site-footer">
+    <p>Unofficial CDFFR study aid based on user-provided course materials. Not an official exam portal.</p>
+  </footer>
+  <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+  <script type="module" src="./scripts/app.js"></script>
+</body>
+</html>

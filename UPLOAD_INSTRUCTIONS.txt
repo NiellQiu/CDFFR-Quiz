@@ -1,0 +1,46 @@
+CDFFR QUIZ — UPLOAD TO GITHUB
+Repository: https://github.com/NiellQiu/CDFFR-Quiz
+
+EASIEST METHOD FOR WINDOWS
+1. Extract the ZIP file.
+2. Open the extracted CDFFR-Quiz-GitHub-Upload folder.
+3. Double-click UPLOAD_TO_GITHUB.bat.
+4. Sign in to GitHub if Git Credential Manager opens a browser window.
+5. After the upload finishes, open:
+   https://github.com/NiellQiu/CDFFR-Quiz
+6. Go to Settings > Pages.
+7. Under Build and deployment, select:
+   Source: Deploy from a branch
+   Branch: main
+   Folder: / (root)
+8. Click Save.
+
+If Windows blocks the BAT file:
+- Right-click UPLOAD_TO_GITHUB.ps1 and choose Run with PowerShell.
+- If PowerShell blocks scripts, open PowerShell in this folder and run:
+  powershell -ExecutionPolicy Bypass -File .\UPLOAD_TO_GITHUB.ps1
+
+MANUAL GITHUB WEBSITE METHOD
+Use this if the repository already has files or the script cannot push:
+
+1. Open https://github.com/NiellQiu/CDFFR-Quiz
+2. Select Add file > Upload files.
+3. Drag these items into GitHub:
+   index.html
+   styles folder
+   scripts folder
+   data folder
+   README.md
+   CONTENT_AUDIT.md
+   package.json
+   tests folder
+4. Enter commit message:
+   Deploy CDFFR Quiz website
+5. Select Commit changes.
+6. Enable GitHub Pages using the steps above.
+
+IMPORTANT
+- index.html must be in the repository root.
+- Do not upload the outer folder as one unopened ZIP file.
+- GitHub Pages needs the actual extracted files and folders.
+- Never paste your GitHub password or personal access token into chat.
